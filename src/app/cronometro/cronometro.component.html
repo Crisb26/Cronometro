@@ -1,0 +1,86 @@
+<div class="cronometro-container">
+  <div class="cronometro-card">
+    <h2 class="titulo">Cronómetro</h2>
+
+    <div class="display-tiempo">
+      <span class="tiempo-numero">{{ formatear(horas) }}</span>
+      <span class="separador">:</span>
+      <span class="tiempo-numero">{{ formatear(minutos) }}</span>
+      <span class="separador">:</span>
+      <span class="tiempo-numero">{{ formatear(segundos) }}</span>
+      <span class="separador">.</span>
+      <span class="tiempo-numero milisegundos">{{ formatear(milisegundos) }}</span>
+    </div>
+
+    <div class="controles">
+      <button 
+        class="btn btn-iniciar" 
+        (click)="iniciar()" 
+        [disabled]="estaEjecutando">
+        <span class="icono">▶</span> Iniciar
+      </button>
+
+      <button 
+        class="btn btn-pausar" 
+        (click)="pausar()" 
+        [disabled]="!estaEjecutando">
+        <span class="icono">⏸</span> Pausar
+      </button>
+
+      <button 
+        class="btn btn-reiniciar" 
+        (click)="reiniciar()">
+        <span class="icono">⟳</span> Reiniciar
+      </button>
+    </div>
+
+    <div class="estado">
+      <p [class.activo]="estaEjecutando">
+        {{ estaEjecutando ? '● En ejecución' : '○ Pausado' }}
+      </p>
+    </div>
+  </div>
+</div>
+<div class="cronometro-container">
+  <div class="cronometro-card">
+    <h2 class="titulo">Cronómetro</h2>
+
+    <div class="display-tiempo">
+      <span class="tiempo-numero">{{ formatear(horas) }}</span>
+      <span class="separador">:</span>
+      <span class="tiempo-numero">{{ formatear(minutos) }}</span>
+      <span class="separador">:</span>
+      <span class="tiempo-numero">{{ formatear(segundos) }}</span>
+      <span class="separador">.</span>
+      <span class="tiempo-numero milisegundos">{{ formatear(milisegundos) }}</span>
+    </div>
+
+    <div class="controles">
+      <button 
+        class="btn btn-iniciar" 
+        (click)="iniciar()" 
+        [disabled]="estaEjecutando">
+        <span class="icono">▶</span> Iniciar
+      </button>
+
+      <button 
+        class="btn btn-pausar" 
+        (click)="pausar()" 
+        [disabled]="!estaEjecutando">
+        <span class="icono">⏸</span> Pausar
+      </button>
+
+      <button 
+        class="btn btn-reiniciar" 
+        (click)="reiniciar()">
+        <span class="icono">⟳</span> Reiniciar
+      </button>
+    </div>
+
+    <div class="estado">
+      <p [class.activo]="estaEjecutando">
+        {{ estaEjecutando ? '● En ejecución' : '○ Pausado' }}
+      </p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,131 @@
+/* Contenedor principal (no establece fondo global) */
+.cronometro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta del cronómetro */
+.cronometro-card {
+  background: #1f2937; /* gray-800 */
+  border: 1px solid #374151; /* gray-700 */
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  min-width: 360px;
+  color: #e5e7eb; /* gray-200 */
+}
+
+/* Título */
+.titulo {
+  color: #e5e7eb;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Display del tiempo */
+.display-tiempo {
+  background: #111827; /* gray-900 */
+  color: #e5e7eb;
+  padding: 20px 16px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  border: 1px solid #334155; /* slate-700 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tiempo-numero {
+  display: inline-block;
+  min-width: 56px;
+  text-align: center;
+}
+
+.tiempo-numero.milisegundos {
+  min-width: 46px;
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+.separador {
+  margin: 0 6px;
+  opacity: 0.7;
+}
+
+/* Controles */
+.controles {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: 1px solid #4b5563; /* gray-600 */
+  background: #374151; /* gray-700 */
+  color: #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: #4b5563; /* gray-600 */
+  border-color: #6b7280; /* gray-500 */
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Estado */
+.estado {
+  margin-top: 12px;
+}
+
+.estado p {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #9ca3af; /* gray-400 */
+}
+
+.estado p.activo {
+  color: #e5e7eb; /* gray-200 */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cronometro-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px 16px;
+  }
+
+  .display-tiempo {
+    font-size: 2rem;
+  }
+
+  .tiempo-numero.milisegundos {
+    font-size: 1.25rem;
+  }
+
+  .controles {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

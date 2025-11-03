@@ -1,0 +1,44 @@
+<div class="cronometro-container">
+  <div class="cronometro-card">
+    <h2 class="titulo">Cronómetro</h2>
+
+    <div class="display-tiempo">
+      <span class="tiempo-numero">{{ formatear(horas) }}</span>
+      <span class="separador">:</span>
+      <span class="tiempo-numero">{{ formatear(minutos) }}</span>
+      <span class="separador">:</span>
+      <span class="tiempo-numero">{{ formatear(segundos) }}</span>
+      <span class="separador">.</span>
+      <span class="tiempo-numero milisegundos">{{ formatear(milisegundos) }}</span>
+    </div>
+
+    <div class="controles">
+      <button 
+        class="btn"
+        (click)="iniciar()" 
+        [disabled]="estaEjecutando">
+        Iniciar
+      </button>
+
+      <button 
+        class="btn"
+        (click)="pausar()" 
+        [disabled]="!estaEjecutando">
+        Pausar
+      </button>
+
+      <button 
+        class="btn"
+        (click)="reiniciar()">
+        Reiniciar
+      </button>
+    </div>
+
+    <div class="estado">
+      <p [class.activo]="estaEjecutando">
+        Estado: {{ estaEjecutando ? 'En ejecución' : 'En pausa' }}
+      </p>
+    </div>
+  </div>
+</div>
+ 

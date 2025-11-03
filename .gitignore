@@ -1,0 +1,44 @@
+# Root Git ignore for Node/Angular monorepo structure
+# Dependencies
+node_modules/
+
+# Build outputs
+/dist/
+**/dist/
+/.angular/
+**/.angular/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage and test
+coverage/
+.jest/
+
+# Env/config (add as needed)
+.env
+.env.*
+*.local
+
+# Angular cache
+.angular/cache/
+**/.angular/cache/
+
+# Misc
+/tmp/
+.temp/
